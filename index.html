@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>LIBECO</title>
+</head>
+<body>
+<script>
+  const hash = window.location.hash;
+  if(hash && hash.includes("access_token")){
+    window.location.href = "https://yr7249.github.io/libeco/login.html" + hash;
+  } else {
+    window.location.href = "https://yr7249.github.io/libeco/";
+  }
+</script>
+</body>
+</html>
